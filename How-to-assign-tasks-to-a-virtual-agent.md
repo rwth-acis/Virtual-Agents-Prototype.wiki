@@ -15,4 +15,4 @@ Make sure that the respective animation is available and correctly set up in you
 ## Waiting
 * WaitForSeconds(float secondsWaiting, bool asap = false)
 
-Alternatively, you can create IAgentTask tasks using the constructors in the agent task classes provided in the VirtualAgentsFramework.AgentTasks namespace. Then, you can use the methods ScheduleTask(IAgentTask task) and ExecuteTask(IAgentTask task) from the Agent class in order to assign the tasks to the agent.
+Alternatively, you can create IAgentTask tasks using the constructors in the agent task classes provided in the VirtualAgentsFramework.AgentTasks namespace. Then, you can use the methods ScheduleTask(IAgentTask task) and ExecuteTaskASAP(IAgentTask task) from the Agent class in order to assign the tasks to the agent.
